@@ -1,8 +1,21 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `tilttek/rpg-calendar-events` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.1.1-alpha - 2026-12-08
+
+### Changed
+
+- Requires `phil/almanac` 0.2.0-alpha, released beside this version; earlier versions are no longer accepted.
+
+### Security
+
+- Requires `phil/url` 0.1.6-alpha, whose `InvalidUrl` shows a refused address by its origin alone; earlier versions are
+  no longer accepted.
 
 ## 0.1.0-alpha - 2026-11-26
 
