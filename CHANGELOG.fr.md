@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=869ff2529869247c1d0e381a42f8c43fc0658413c2f537e6aa810b437fa13852 -->
+<!-- phil-dev source-sha256=830808c9a482b4761de7abc8bbaf1893a6b5e40344418c4eae3e8149de12e6e9 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,7 +7,13 @@ Tous les changements notables de `tilttek/rpg-calendar-events` sont consignés d
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.1.2-alpha - 2026-12-16
+
+### Modifié
+
+- Exige `phil/url` 0.2, la version mineure publiée le 2026-12-15, et aucune plus ancienne.
+
+## 0.1.1-alpha - 2026-12-08
 
 ### Modifié
 
